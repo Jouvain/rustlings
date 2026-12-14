@@ -1,5 +1,7 @@
 fn main() {
-    // You can optionally experiment here.
+    let test_numbers = (4,5,6);
+    let test = test_numbers.0;
+    print!("The first digit is {test}");
 }
 
 #[cfg(test)]
@@ -10,7 +12,7 @@ mod tests {
 
         // TODO: Use a tuple index to access the second element of `numbers`
         // and assign it to a variable called `second`.
-        // let second = ???;
+        let second = numbers.1;
 
         assert_eq!(second, 2, "This is not the 2nd number in the tuple!");
     }
